@@ -1,29 +1,45 @@
 # Matriz de Rastreabilidade — PG-FDIA Grid GP
 
-As datas de 13/11, 20/11 e 27/11/2026 são os marcos originais. A Missão 4 foi divulgada em 03/12 e consolidada documentalmente em 04/12/2026. Status abaixo reflete os artefatos disponíveis e não presume aceite do professor ou participação individual sem evidência.
+Esta matriz relaciona os critérios acadêmicos, atividades, responsáveis, documentos e evidências. Distingue a distribuição planejada da contribuição comprovada.
 
-| ID | Requisito / Critério | Issue / Atividade | Responsável previsto | Evidência versionada | Estado documental em 04/12/2026 |
-|---|---|---|---|---|---|
-| RT-01 | Artigo 1 — FDIA | #1 | David | [Síntese crítica 07](./07-artigo-1-fdia.md), issue #1 | Síntese criada; issue fechada; revisar autoria/aceite |
-| RT-02 | Artigo 2 — Gestão | #2 | Lucas (planejado; assignee formal pendente) | [Síntese crítica 08](./08-artigo-2-gestao.md), issue #2 | Síntese criada; issue fechada; convite de Lucas com erro |
-| RT-03 | Artigo 3 — Arquitetura | #3 | Entony | [Síntese crítica 09](./09-artigo-3-arquitetura.md), issue #3 | Síntese criada; issue fechada; revisar aceite |
-| RT-04 | Controles FDIA por camada / A3 | #7 | David originalmente; Enio consolidou a versão final | [Controles por camada](./01-controles-por-camada.md) | Documento criado e corrigido; revisão individual de David ainda não comprovada |
-| RT-05 | Matriz IEEE 14-Bus / A3 | #8 | Entony originalmente; Enio consolidou a versão final | [Matriz de priorização](./02-matriz-priorizacao-ieee14.md) | Documento atualizado com M4 e custo normalizado hipotético; requer validação técnica |
-| RT-06 | Playbook de resposta / A3 | #9 | Lucas e Entony previstos; Enio coordenou | [Playbook](./03-playbook-resposta-fdia.md) | Documento atualizado com procedimento e comunicação M4 |
-| RT-07 | Riscos e acompanhamento / A5 | #4 | David | [Riscos R1–R7](./05-registro-acompanhamento-riscos.md) | Entrega inicial atribuída a David conforme informação da equipe; issue #4 fechada; atualização M4 incorporada |
-| RT-08 | Decisões técnicas/gestão / A6 | #5 | Enio; Lucas consultado | [Auditoria e decisões D1–D4](./04-auditoria-riscos-decisoes-20-11.md) | Documento consolidado; issue #5 |
-| RT-09 | Missão 4 — impacto, alternativas e decisão | #6 | Enio; David e Entony em papéis previstos; Lucas no playbook | [Relatório da Missão 4](./06-missao-4-crise-inesperada.md) | Cenário, quatro alternativas, decisão, orçamento normalizado e mesa sintética documentados |
-| RT-10 | Gestão de responsabilidade | RACI | Todos conforme papéis | [RACI](./RACI.md) | Matriz atualizada, com ressalva de acesso/atribuição de Lucas |
-| RT-11 | TAP e escopo | TAP | Enio consolidou | [TAP](./TAP.md) | Objetivo, escopo, fora de escopo, entregáveis e critérios de sucesso atualizados |
+| ID | Requisito / entrega | Issue | Responsável planejado/original | Evidência versionada | Situação documental em 04/12/2026 |
+|---|---|---:|---|---|---|
+| RT-01 | Artigo 1 — FDIA | #1 | David | [Síntese crítica](./07-artigo-1-fdia.md), issue e comentário | Síntese criada e vinculada; revisão individual deve ser comprovada pelo integrante |
+| RT-02 | Artigo 2 — Gestão | #2 | Lucas | [Síntese crítica](./08-artigo-2-gestao.md), issue e comentário | Síntese criada e vinculada; assignee de Lucas bloqueado pelo convite |
+| RT-03 | Artigo 3 — Arquitetura | #3 | Entony | [Síntese crítica](./09-artigo-3-arquitetura.md), issue e comentário | Síntese criada e vinculada; revisão individual deve ser comprovada |
+| RT-04 | EAP 3.1 — Ameaças e controles por camada | #7 | David | [Controles por camada](./01-controles-por-camada.md) | Documento consolidado; issue aberta para evidência individual de David e validação técnica |
+| RT-05 | EAP 3.2 — Matriz de priorização IEEE 14-Bus | #8 | Entony | [Matriz IEEE 14-Bus](./02-matriz-priorizacao-ieee14.md) | Documento revisado com cenário de corte de 30% e custos normalizados; revisão técnica de Entony pendente |
+| RT-06 | EAP 3.3 — Playbook de resposta FDIA | #9 | Lucas e Enio (conforme planejamento inicial); Entony no documento preliminar | [Playbook](./03-playbook-resposta-fdia.md) | Fluxo e comunicação consolidados por Enio; revisão individual dos demais pendente |
+| RT-07 | Registro e acompanhamento de riscos inicial | #4 | David | [Registro R1–R7](./05-registro-acompanhamento-riscos.md) | Entrega inicial de David informada em 03/12; issue fechada; revisão da Missão 4 acrescentada |
+| RT-08 | Decisões técnicas e gerenciais D1–D4 | #5 | Enio; Lucas consultado/planejado | [Auditoria e decisões](./04-auditoria-riscos-decisoes-20-11.md) | D1–D4 registradas; issue pronta para encerramento documental, sem alegar aprovação dos ausentes |
+| RT-09 | Missão 4 — PG-FDIA Grid | #6 | Enio (coordenação), David (riscos), Entony (técnico), Lucas (procedimento planejado) | [Relatório da Missão 4](./06-missao-4-crise-inesperada.md) | Impactos, alternativas, decisão, modelo orçamentário e exercício de mesa documentados |
+| RT-10 | Gestão do orçamento reduzido em 30% | #6 / #8 | Enio e Entony (planejamento) | Seção de custo normalizado da matriz e relatório M4 | Demonstração de 100 UC para 70 UC; premissas fictícias e limites explícitos |
+| RT-11 | Resposta padronizada ao alerta de medidor | #6 / #9 | Enio, Entony e Lucas (papéis planejados) | Seções de resposta do playbook e relatório M4 | Exercício sintético documentado; nenhuma execução em infraestrutura real |
 
-## Referências bibliográficas
-- [Artigo 1 — Liang et al. (2017)](./07-artigo-1-fdia.md)
-- [Artigo 2 — Al Khasabah et al. (2025)](./08-artigo-2-gestao.md)
-- [Artigo 3 — Szczepaniuk e Szczepaniuk (2025)](./09-artigo-3-arquitetura.md)
+## 2. Evidências e critérios de participação
 
-## Critérios de evidência
-1. Vincular issue, responsável e artefato.
-2. Registrar commits, PRs, revisões ou comentários reais como evidência individual.
-3. Separar responsabilidade planejada de execução efetivamente comprovada.
-4. Registrar data efetiva e estado de aceite.
-5. Não confundir publicação de um documento com validação técnica ou aprovação do professor.
+- A existência de um documento não prova, isoladamente, a autoria de todos os responsáveis indicados.
+- Evidências individuais devem ser commits, PRs, comentários substantivos, revisões ou aceite identificável.
+- A entrega inicial do registro de riscos por David está reconhecida conforme informação da equipe e fechamento da issue #4.
+- A síntese e consolidação documental de dezembro foram realizadas por Enio; não atribuir retroativamente essa produção a integrantes ausentes.
+- Lucas permanece sem assignee formal até o problema do convite ser resolvido.
+
+## 3. Issues e estado de acompanhamento
+
+| Issue | Estado no GitHub consultado | Observação |
+|---:|---|---|
+| #1–#3 | Fechadas | Comentários de referência; sínteses críticas versionadas nos documentos 07–09 |
+| #4 | Fechada | Registro inicial de riscos entregue por David |
+| #5 | Aberta | Decisões D1–D4 registradas; requer atualização/fechamento administrativo |
+| #6 | Aberta | Relatório Missão 4 documentado; campos do Project exigem atualização manual |
+| #7 | Aberta | Falta evidência individual específica de David para EAP 3.1 |
+| #8 | Aberta | Matriz consolidada; falta revisão individual de Entony |
+| #9 | Aberta | Playbook consolidado; falta revisão/contribuição individual de Lucas/Entony |
+
+## 4. Limitações
+
+O GitHub Projects não pôde ser atualizado pela integração disponível nesta sessão. Os campos de Status, Priority e Data de Entrega devem ser conferidos no Board/Table. Os documentos refletem a situação das issues e as evidências consultadas em 04/12/2026.
+
+## 5. Atualização
+
+Ao adicionar nova evidência, registrar issue, autor, commit/PR ou comentário, status real e data. Não transformar papel planejado em prova de participação.
