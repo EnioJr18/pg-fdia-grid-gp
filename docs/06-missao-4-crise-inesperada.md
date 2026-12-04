@@ -1,110 +1,152 @@
 # Missão 4 — A Crise Inesperada
-## PG-FDIA Grid: repriorização de medidores críticos e resposta a incidente
+## PG-FDIA Grid: orçamento, priorização de medidores e resposta a alerta FDIA
 
-**Projeto:** PG-FDIA Grid GP  
-**Data do registro:** 04/12/2026  
-**Cenário divulgado pelo professor:** 03/12/2026  
-**Coordenador do exercício:** Enio Eduardo Leão da Silva Junior (2024002837)  
-**Natureza:** simulação acadêmica — nenhuma atividade em sistemas reais
+**Enunciado divulgado:** 03/12/2026  
+**Consolidação documental:** 04/12/2026  
+**Coordenação do registro:** Enio Eduardo Leão da Silva Junior (2024002837)  
+**Natureza:** exercício acadêmico de mesa, com valores sintéticos; sem teste ou intervenção em infraestrutura real.
 
-## 1. Contexto da crise
+## 1. Contexto
 
-O enunciado apresenta duas ocorrências simultâneas:
+O professor apresenta duas mudanças simultâneas:
 
-1. O orçamento de proteção dos medidores foi reduzido em **30%**, sem aumento do orçamento disponível.
-2. Um medidor de uma área importante ficou com proteção insuficiente e surgiu um alerta simulado de inconsistência nos dados desse medidor.
+1. Redução de 30% no orçamento de proteção dos medidores, sem alteração do orçamento disponível.
+2. Identificação de um medidor de área importante com proteção insuficiente e alerta simulado de inconsistência nos dados.
 
-Para tornar o estudo concreto, a equipe adota a **Barra 9 do modelo IEEE 14-Bus como medidor-alvo**. Essa escolha decorre da sua posição na matriz de priorização existente (4º lugar, prioridade 2) e é uma premissa didática do grupo. Não se afirma que houve ataque ou comprometimento real. **Alerta de inconsistência não é confirmação de FDIA.**
+A equipe adotou a **Barra 9 do modelo IEEE 14-Bus como alvo didático** para tornar a análise concreta. Essa escolha é uma premissa da equipe, não uma identificação expressa no enunciado. O alerta é tratado como anomalia em análise, não como FDIA confirmada.
 
-## 2. Impacto no projeto
+## 2. Impactos no projeto
 
-| Dimensão | Impacto identificado | Efeito no planejamento |
+| Dimensão | Impacto | Resposta no planejamento |
 |---|---|---|
-| **Financeiro** | O teto de proteção passa de B0 para 0,70B0 | Recalcular custos por medidor e por controle; priorizar gastos e fasear itens adicionais |
-| **Técnico** | A proteção avançada inicialmente prevista para cinco barras pode não caber no novo limite; a Barra 9 passa a ter alerta | Revisar a ordem de prioridade e ampliar verificação/monitoramento na Barra 9 |
-| **Operacional** | O alerta exige triagem, validação cruzada e comunicação entre responsáveis | Definir coordenador, analista técnico, responsável por riscos e responsável pelo playbook |
-| **Cronograma** | A reavaliação de custos e da estratégia precede a confirmação do pacote de proteção | Incluir uma etapa de replanejamento e deslocar melhorias não essenciais da Barra 1 para fase posterior |
-| **Qualidade e auditoria** | Decisão apressada pode produzir falsa confirmação de FDIA ou deixar a justificativa sem evidência | Registrar hipóteses alternativas, dados sintéticos, decisão, autor e data |
-
-Não há composição de custos unitários por medidor no material disponível. Assim, o impacto financeiro quantificável neste momento é a redução de 30% no orçamento total; qualquer valor monetário ou promessa de cobertura precisa aguardar a estimativa detalhada.
+| Financeiro | O limite de orçamento passa a 70% do original | Recalcular a composição de controles e usar modelo de custo normalizado enquanto não houver preços |
+| Técnico | O medidor-alvo tem proteção insuficiente e alerta de inconsistência | Priorizar verificação da Barra 9 e comparar fontes independentes sintéticas |
+| Operacional | A equipe precisa saber quem recebe, analisa, decide e comunica | Definir coordenador, analista técnico, responsável por riscos e responsável por playbook |
+| Prazo | A matriz e o plano precisam ser revistos antes de fechar o escopo | Inserir replanejamento e fasear melhorias adicionais |
+| Qualidade/auditoria | Há risco de atribuir causa sem evidência ou de deixar decisão sem justificativa | Preservar hipóteses alternativas, dados, papéis e decisões |
 
 ## 3. Alternativas avaliadas
 
-| Alternativa | Estratégia | Benefícios | Custos/risco | Decisão |
+| Alternativa | Estratégia | Benefício | Limitação | Decisão |
 |---|---|---|---|---|
-| **A — Manter o plano original** | Manter os cinco medidores com proteção avançada | Evita mudança de escopo e mantém a proposta inicial | Não demonstra aderência ao novo teto de 70% do orçamento | Não manter sem desconto/faseamento comprovado |
-| **B — Corte linear** | Reduzir 30% de todos os controles | É simples de aplicar | Pode enfraquecer todos os pontos, inclusive os mais críticos, e não resolve a lacuna do medidor alertado | Rejeitada |
-| **C — Proteção em níveis e repriorização** | Manter proteção avançada em 4, 5 e 2; reforçar 9 devido ao alerta; manter proteção essencial e monitoramento em 1 | Concentra os recursos nos maiores índices e no ponto com alerta; não abandona a proteção básica | Requer detalhamento de custos e acompanhamento maior na Barra 1 | **Recomendada** |
-| **D — Substituição imediata da solução** | Trocar fornecedor/tecnologia por uma opção de menor preço | Pode oferecer redução de preço | Compatibilidade, eficácia e segurança precisam ser reavaliadas; substituição imediata aumenta risco de cronograma | Não recomendada nesta etapa |
+| A — Manter | Preservar o plano original de cinco barras avançadas | Evita mudanças no escopo inicial | Não comprova aderência ao novo teto de 70% | Não recomendada sem reorçamento |
+| B — Corte linear | Reduzir todos os controles em 30% | Simplicidade de cálculo | Enfraquece todos os pontos de forma uniforme e não prioriza o medidor com alerta | Rejeitada |
+| C — Adaptar | Manter controles essenciais em todas as barras e concentrar pacote avançado nas barras 4, 5, 2 e 9 | Prioriza criticidade e alerta, mantendo proteção-base | Exige pacote otimizado e gestão de risco residual | **Recomendada** |
+| D — Substituir | Trocar tecnologia/fornecedor imediatamente | Pode reduzir custo unitário | Custos, compatibilidade, eficácia e prazo não estão demonstrados | Não recomendada como resposta imediata |
 
 ## 4. Decisão justificada
 
-**Decisão da equipe: ADAPTAR a estratégia de proteção.**
+**Decisão: ADAPTAR a estratégia de proteção.**
 
-A equipe não recomenda manter a compra original sem reorçamento, nem substituir imediatamente a solução de detecção. A resposta escolhida é uma priorização em níveis:
+A equipe mantém uma linha de base de controles essenciais e monitoramento para as 14 barras, mas concentra a proteção avançada nas barras 4, 5, 2 e 9. A Barra 9 recebe prioridade de triagem devido ao alerta simulado. A Barra 1 mantém proteção essencial e monitoramento, enquanto melhorias avançadas adicionais são faseadas.
 
-- **Proteção avançada:** preservar primeiro as barras 4, 5 e 2, que possuem os maiores índices de criticidade da matriz atual.
-- **Reforço orientado pelo alerta:** elevar a Barra 9 à prioridade de resposta imediata no exercício, com validação da medição e direcionamento dos controles adicionais compatíveis com o orçamento.
-- **Proteção essencial mantida:** a Barra 1 não fica desprotegida; mantém controle de acesso, registros, validação estatística e monitoramento. Melhorias adicionais de maior custo são faseadas para etapa posterior.
-- **Demais barras:** permanecem sob monitoramento proporcional ao risco, com revisão de prioridade caso surjam novas evidências.
+A recomendação combina o ranking da matriz, a ocorrência simulada, a necessidade de manter controles básicos e o teto orçamentário. Ela é reversível: a equipe deve recalcular prioridades se evidências sintéticas futuras apontarem outro ponto de maior risco.
 
-Com proteção avançada em quatro das 14 barras, a cobertura avançada representa **28,6%** do sistema-modelo. A Barra 1 permanece com controles básicos; portanto, não deve ser descrita como totalmente desprotegida. A viabilidade do plano dentro de 0,70B0 deve ser confirmada a partir de cotações ou estimativas por item.
+## 5. Demonstração de custo normalizado
 
-### Critérios usados para decidir
+Não foram fornecidos custos de fornecedores. Para avaliar a lógica do corte, usa-se um orçamento fictício de 100 unidades de custo (UC):
 
-1. Índice de criticidade da matriz multicritério (impacto, centralidade e custo-benefício).
-2. Existência de alerta e insuficiência de proteção no ponto simulado.
-3. Possibilidade de reduzir custo sem retirar todos os controles de um ponto crítico.
-4. Segurança operacional e disponibilidade de fontes independentes para a validação.
-5. Capacidade de cumprir o cronograma após faseamento e reestimativa.
-6. Rastreabilidade da decisão e possibilidade de reversão caso novos dados mudem a classificação.
+| Componente do plano-base | Cálculo | Custo |
+|---|---|---:|
+| Controles essenciais e monitoramento em 14 barras | Pacote agregado | 40 UC |
+| Proteção avançada inicial em cinco barras | 5 × 12 UC | 60 UC |
+| **Total-base** |  | **100 UC** |
 
-## 5. Protocolo de resposta ao alerta simulado
+Com o corte de 30%, o novo teto é 70 UC.
 
-| Etapa | Procedimento | Responsável |
+| Componente do plano adaptado | Cálculo | Custo |
+|---|---|---:|
+| Controles essenciais e monitoramento em 14 barras | Mantidos | 40 UC |
+| Proteção avançada otimizada nas barras 4, 5, 2 e 9 | 4 × 7,5 UC | 30 UC |
+| **Total adaptado** |  | **70 UC** |
+
+A economia hipotética de 30 UC decorre de retirar a expansão avançada da Barra 1 nesta etapa (12 UC) e de padronizar/compartilhar monitoramento e fasear melhorias não essenciais (18 UC). Esses valores são hipóteses para a simulação. A solução só seria financeiramente aprovada em contexto real após cotações e avaliação de requisitos mínimos; esta atividade não realiza tal aprovação.
+
+## 6. Exercício de mesa — resultado com dados sintéticos
+
+### 6.1 Dados do cenário
+
+Foi montado um exemplo sintético para testar o fluxo de triagem. Os valores abaixo não vêm de medidor real nem representam operação real do IEEE 14-Bus.
+
+| Fonte sintética | Leitura simulada (p.u.) |
+|---|---:|
+| Medidor da Barra 9 sob análise | 1,047 |
+| Referência independente A | 1,021 |
+| Referência independente B | 1,020 |
+| Referência independente C | 1,022 |
+| Mediana das referências | **1,021** |
+
+A diferença relativa entre a leitura sob análise e a mediana é:
+
+$$
+\frac{1{,}047 - 1{,}021}{1{,}021} \times 100 \approx 2{,}55\%
+$$
+
+Para este exercício, a equipe define **2,0%** como limiar didático de sinalização. Esse limiar foi criado para testar o procedimento; não é parâmetro de proteção de rede nem valor normativo.
+
+### 6.2 Resultado do exercício
+
+- O valor da Barra 9 excedeu o limiar didático em aproximadamente 2,55%.
+- O alerta foi classificado como **anomalia em análise**.
+- Foram comparadas três fontes sintéticas de referência; a mediana foi adotada como valor-base do exercício.
+- A equipe não concluiu que houve FDIA, pois a divergência, isoladamente, não prova intenção maliciosa.
+- As hipóteses de falha de medidor, comunicação, sincronismo, configuração e manutenção permaneceram abertas.
+- A resposta simulada foi registrar, escalar, restringir o uso analítico da leitura questionada no exercício e solicitar avaliação complementar.
+
+### 6.3 Linha do tempo simulada
+
+| Tempo do exercício | Ação | Papel |
 |---|---|---|
-| **1. Acionamento** | Registrar o alerta, horário, medidor/Barra 9, turno e fonte; classificar inicialmente como “anomalia em análise” | Enio — coordenador |
-| **2. Verificação** | Comparar os dados com fontes independentes sintéticas, histórico e estimativa de estado; verificar falha de medidor, comunicação, sincronismo e manutenção | Entony — análise técnica |
-| **3. Risco e impacto** | Atualizar probabilidade/impacto, prioridade, custo e prazo no registro de riscos | David — responsável pelo registro |
-| **4. Decisão** | Registrar a alternativa escolhida e as razões; não declarar FDIA sem evidência corroborada | Enio, com parecer técnico de Entony |
-| **5. Comunicação** | Padronizar destinatários, escalonamento e mensagem inicial sem afirmar causa não confirmada | Lucas — procedimento/comunicação, com Enio como aprovador |
-| **6. Revisão** | Atualizar matriz, playbook, RACI, rastreabilidade e tarefas do Board; realizar exercício de mesa com dados sintéticos | Todos, conforme seus papéis |
+| T+0 min | Receber alerta SIM-FDIA-001, registrar fonte e horário | Enio — coordenação |
+| T+5 min | Classificar como anomalia em análise | Enio |
+| T+15 min | Comparar medidor com três fontes sintéticas e calcular divergência | Entony — análise técnica |
+| T+20 min | Registrar impacto no risco R7 e atualizar evidências | David — gestão de riscos |
+| T+30 min | Preparar mensagem neutra e encaminhamento ao responsável do exercício | Lucas — procedimento planejado; Enio aprova |
+| T+60 min | Registrar conclusão do exercício: anomalia sinalizada, causa não confirmada e necessidade de investigação adicional | Enio e Entony |
 
-**Regra de segurança:** as atividades limitam-se a dados sintéticos, análise documental e simulação isolada. Não executar comandos, varreduras, desconexões, alterações de configuração ou testes em medidores, SCADA, EMS ou qualquer infraestrutura real.
+Esta linha do tempo é uma execução documental de mesa com dados criados para o exercício; não representa participação confirmada de todos os integrantes nem execução de teste real.
 
-## 6. Atualização do planejamento
+## 7. Responsabilidades e comunicação
 
-As datas abaixo são **metas internas propostas** para organizar a conclusão, não prazos publicados pelo professor.
+| Integrante | Papel planejado | Responsabilidade |
+|---|---|---|
+| Enio | Coordenação e decisão | Coordenar o registro, aprovar a classificação e a comunicação |
+| David | Gestão de riscos | Atualizar riscos, impacto de custo/prazo e evidências |
+| Entony | Análise técnica | Revisar ranking, dados sintéticos e hipóteses alternativas |
+| Lucas | Procedimento/comunicação | Revisar escalonamento e playbook; atribuição formal no GitHub pendente pelo convite |
 
-| Marco | Atividade | Responsável | Evidência |
+### Mensagem inicial simulada
+
+**Assunto: Alerta simulado de inconsistência em medidor crítico — ocorrência em análise**
+
+Foi registrado um alerta simulado de inconsistência associado ao medidor da Barra 9 no exercício PG-FDIA Grid. A ocorrência está em triagem e ainda não há confirmação de ataque FDIA. A equipe está comparando os dados com fontes independentes e verificando hipóteses técnicas alternativas, incluindo falha de medição, comunicação e sincronismo. O plano de proteção também está sendo reavaliado em razão da redução simulada de 30% do orçamento. Uma nova atualização será emitida após a revisão técnica do cenário.
+
+## 8. Atualização do planejamento
+
+As datas abaixo são metas internas de consolidação, não prazos oficiais adicionais do professor.
+
+| Data interna | Atividade | Responsável planejado | Evidência |
 |---|---|---|---|
-| **04/12/2026** | Reabrir issue da Missão 4, registrar cenário, decisão preliminar e riscos R6–R7 | Enio + David | Issue #6; este documento; registro de riscos |
-| **05/12/2026** | Revisar matriz IEEE 14-Bus e conferir premissa da Barra 9 | Entony + Enio | Matriz IEEE 14-Bus |
-| **07/12/2026** | Revisar fluxo de resposta, papéis e comunicação; preparar exercício de mesa | Lucas (contribuição planejada) + Enio | Playbook FDIA |
-| **08/12/2026** | Revisar custo estimado, atualizar planejamento, RACI e rastreabilidade; registrar aprovação da equipe | David + Enio + Entony + Lucas | Registro de riscos, RACI, Matriz de Rastreabilidade e Project |
+| 04/12/2026 | Registrar decisão, riscos R6–R7, matriz, playbook e resultado do exercício de mesa | Enio, com papéis definidos na RACI | Issues #5 e #6; documentos 02, 03 e 05 |
+| 05/12/2026 | Revisar premissas, classificação da Barra 9 e modelo de custo normalizado | Enio e Entony | Matriz IEEE 14-Bus |
+| 07/12/2026 | Revisar procedimento, comunicação e passagem de informação | Lucas, contribuição planejada; Enio coordena | Playbook |
+| 08/12/2026 | Conferir rastreabilidade, pendências de participação e pacote final | Enio; papéis de David e Entony registrados | RACI e Matriz de Rastreabilidade |
 
-Se a equipe não obtiver custos detalhados até a revisão, registrar explicitamente essa limitação e manter a decisão como preliminar, sem inventar valores.
+O marco original de 27/11/2026 já passou. O cronograma interno acima organiza a consolidação do material, sem presumir extensão de prazo concedida pelo professor.
 
-## 7. Indicadores de acompanhamento
+## 9. Critérios de encerramento do exercício
 
-- **Orçamento:** estimativa revisada / orçamento original; limite máximo = 70%.
-- **Cobertura:** medidores com proteção avançada e com proteção essencial, separados por nível.
-- **Integridade do alerta:** quantidade de fontes independentes verificadas e hipóteses ainda não descartadas.
-- **Tempo de triagem:** horário de recebimento versus horário de registro/classificação no exercício.
-- **Rastreabilidade:** percentual de decisões com justificativa, responsável, data e evidência.
-- **Plano de ação:** tarefas concluídas, pendentes e bloqueadas.
+- Cenário, impactos e alternativas documentados.
+- Decisão preliminar justificada e ligada aos riscos/decisões.
+- Novo teto de 70% demonstrado por modelo normalizado explicitamente hipotético.
+- Matriz IEEE 14-Bus e playbook atualizados.
+- Alerta sintético triado sem declaração indevida de FDIA.
+- RACI e rastreabilidade atualizadas.
+- Pendências de custo real, validação técnica e contribuição individual mantidas explícitas.
+- Nenhuma atividade em infraestrutura real.
 
-As metas numéricas finais devem ser aprovadas pela equipe após detalhamento dos custos e dos dados da simulação.
+## 10. Referências complementares
 
-## 8. Comunicação inicial padronizada
+NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY. **Guide to Operational Technology (OT) Security**. NIST SP 800-82 Rev. 3. Gaithersburg, 2023. DOI: https://doi.org/10.6028/NIST.SP.800-82r3.
 
-> **Assunto: Alerta simulado de inconsistência em medidor crítico — ocorrência em análise**
->
-> Foi registrado um alerta simulado de inconsistência associado ao medidor da Barra 9 no exercício PG-FDIA Grid. A ocorrência está em triagem e, neste momento, não há confirmação de ataque FDIA. A equipe está comparando os dados com fontes independentes e verificando hipóteses técnicas alternativas. O plano de proteção também está sendo reavaliado em razão da redução simulada de 30% do orçamento. A próxima atualização será emitida após a revisão técnica e o registro da decisão.
-
-## 9. Referências de apoio
-
-- NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY (NIST). **Guide to Operational Technology (OT) Security**. NIST SP 800-82 Rev. 3. Gaithersburg, 2023. https://doi.org/10.6028/NIST.SP.800-82r3.
-- NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY (NIST). **Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile**. NIST SP 800-61 Rev. 3. Gaithersburg, 2025. https://doi.org/10.6028/NIST.SP.800-61r3.
-
-Essas referências apoiam a integração entre gestão de riscos, preparação, detecção, resposta, recuperação, comunicação e requisitos de segurança operacional em OT. A proposta foi adaptada apenas para o cenário acadêmico.
+NELSON, Alexander; REKHI, Sanjay; SOUPPAYA, Murugiah; SCARFONE, Karen. **Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile**. NIST SP 800-61 Rev. 3. Gaithersburg, 2025. DOI: https://doi.org/10.6028/NIST.SP.800-61r3.
