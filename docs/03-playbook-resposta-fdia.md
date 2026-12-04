@@ -86,3 +86,8 @@ A simulação deve ocorrer apenas com dados sintéticos, tabelas e modelo acadê
 NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY. **Guide to Operational Technology (OT) Security**. NIST SP 800-82 Rev. 3. Gaithersburg, 2023. DOI: https://doi.org/10.6028/NIST.SP.800-82r3.
 
 NELSON, Alexander; REKHI, Sanjay; SOUPPAYA, Murugiah; SCARFONE, Karen. **Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile**. NIST SP 800-61 Rev. 3. Gaithersburg, 2025. DOI: https://doi.org/10.6028/NIST.SP.800-61r3.
+
+
+## Nota de autoria e validação
+
+A consolidação desta versão do playbook foi realizada por **Enio** para a entrega documental. Lucas e Entony permanecem indicados nos papéis planejados do projeto, mas não se afirma que tenham revisado ou aprovado esta versão. A validação individual deve ser registrada por contribuição efetiva quando possível.
