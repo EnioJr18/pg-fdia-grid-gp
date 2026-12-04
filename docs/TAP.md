@@ -41,6 +41,8 @@ Preencher conforme a Matriz RACI e os responsáveis definidos no GitHub Project.
 | Atraso em uma entrega | Alto | Média | Acompanhar semanalmente no Board e redistribuir tarefas quando necessário |
 | Dependência entre integrantes | Médio | Média | Identificar bloqueios no Board e registrar responsável pela resolução |
 
+O registro detalhado, incluindo evidências e acompanhamento, está em [Registro e Acompanhamento de Riscos](./05-registro-acompanhamento-riscos.md).
+
 ## 8. Critérios de sucesso
 - Entregas concluídas nos marcos definidos.
 - Participação individual evidenciada por issues, assignees, commits e revisões.
