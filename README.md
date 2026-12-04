@@ -6,34 +6,37 @@ Projeto acadêmico de gestão, arquitetura e análise de cibersegurança para at
 
 Estudar ameaças à integridade de medições, organizar controles por camada, priorizar medidores críticos em um modelo IEEE 14-Bus e elaborar resposta padronizada a um cenário simulado.
 
-## Entregáveis
+## Comece por aqui
 
-Consulte o [índice completo de documentação](./docs/README.md).
+- [Índice completo da documentação](./docs/README.md)
+- [Termo de Abertura (TAP)](./docs/TAP.md)
+- [Matriz RACI](./docs/RACI.md)
+- [Matriz de Rastreabilidade](./docs/Matriz-de-Rastreabilidade.md)
+- [Relatório da Missão 4](./docs/06-missao-4-crise-inesperada.md)
 
-| Documento | Conteúdo |
-|---|---|
-| [TAP](./docs/TAP.md) | Objetivo, escopo, entregas e critérios de sucesso |
-| [RACI](./docs/RACI.md) | Responsabilidades da equipe |
-| [Matriz de Rastreabilidade](./docs/Matriz-de-Rastreabilidade.md) | Critérios, issues e evidências |
-| [Artigo 1 — FDIA](./docs/07-artigo-1-fdia.md) | Síntese crítica de Liang et al. (2017) |
-| [Artigo 2 — Gestão](./docs/08-artigo-2-gestao.md) | Síntese crítica de Al Khasabah et al. (2025) |
-| [Artigo 3 — Arquitetura](./docs/09-artigo-3-arquitetura.md) | Síntese crítica de Szczepaniuk e Szczepaniuk (2025) |
-| [Controles por camada](./docs/01-controles-por-camada.md) | Ameaças, superfícies e controles |
-| [Matriz IEEE 14-Bus](./docs/02-matriz-priorizacao-ieee14.md) | Priorização e orçamento normalizado |
-| [Playbook FDIA](./docs/03-playbook-resposta-fdia.md) | Triagem, escalonamento, comunicação e recuperação |
-| [Riscos e decisões](./docs/05-registro-acompanhamento-riscos.md) | R1–R7 |
-| [Missão 4](./docs/06-missao-4-crise-inesperada.md) | Impacto, alternativas, decisão e exercício de mesa |
+## Artigos de referência
+
+- [Artigo 1 — FDIA: Liang et al. (2017)](./docs/07-artigo-1-fdia.md)
+- [Artigo 2 — Gestão: Al Khasabah et al. (2025)](./docs/08-artigo-2-gestao.md)
+- [Artigo 3 — Arquitetura: Szczepaniuk e Szczepaniuk (2025)](./docs/09-artigo-3-arquitetura.md)
+
+## Entregáveis técnicos
+
+- [Mapeamento de ameaças e controles por camada](./docs/01-controles-por-camada.md)
+- [Matriz de priorização IEEE 14-Bus e orçamento normalizado](./docs/02-matriz-priorizacao-ieee14.md)
+- [Playbook de resposta FDIA](./docs/03-playbook-resposta-fdia.md)
+- [Auditoria de riscos e decisões](./docs/04-auditoria-riscos-decisoes-20-11.md)
+- [Registro de riscos R1–R7](./docs/05-registro-acompanhamento-riscos.md)
 
 ## Missão 4 — resumo executivo
 
-**Decisão preliminar:** adaptar a estratégia após redução simulada de 30% do orçamento. O modelo normalizado demonstra 100 unidades de custo no cenário-base e 70 no cenário adaptado. A proteção avançada é concentrada nas barras 4, 5, 2 e 9, mantendo controles essenciais nas demais barras.
+**Decisão recomendada: adaptar** a estratégia após redução simulada de 30% do orçamento. A demonstração normalizada parte de 100 unidades fictícias de custo (UC) e apresenta uma alternativa de 70 UC. A proteção avançada é concentrada nas barras 4, 5, 2 e 9; controles essenciais permanecem distribuídos pelas 14 barras.
 
-A Barra 9 é uma premissa didática da equipe para o alerta, não um detalhe informado no enunciado. Dados do exercício são sintéticos; o alerta é tratado como anomalia em análise, não como FDIA confirmada.
+A Barra 9 é uma premissa didática adotada pela equipe como alvo do alerta, não um detalhe fornecido pelo professor. O exercício de mesa utiliza leituras sintéticas; a ocorrência permanece classificada como anomalia em análise, não como FDIA confirmada.
 
-## Limites
+## Limites e integridade acadêmica
 
-Trata-se de simulação acadêmica e documentação. Não realizar testes, comandos, varreduras, desconexões ou alterações em dispositivos, SCADA, EMS ou qualquer infraestrutura elétrica real. Custos normalizados não representam cotações; o modelo IEEE 14-Bus e as notas de prioridade exigem validação antes de serem tratados como resultados de engenharia.
-
-## Estado da documentação
-
-Documentos e issues estão versionados no GitHub. Atribuições e contribuições individuais devem ser comprovadas por comentários, commits, revisões ou pull requests; a presença de um nome na matriz RACI não substitui evidência de execução.
+- Não executar testes, comandos, varreduras, desconexões ou alterações em dispositivos, SCADA, EMS ou infraestrutura elétrica real.
+- Custos normalizados não representam cotações ou preços de mercado.
+- O modelo IEEE 14-Bus, as notas e as prioridades exigem validação antes de serem tratados como resultados de engenharia.
+- A presença de um nome na RACI não comprova participação; contribuições devem ter evidência individual.
