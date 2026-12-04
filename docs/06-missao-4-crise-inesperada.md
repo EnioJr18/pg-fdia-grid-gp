@@ -150,3 +150,8 @@ O marco original de 27/11/2026 já passou. O cronograma interno acima organiza a
 NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY. **Guide to Operational Technology (OT) Security**. NIST SP 800-82 Rev. 3. Gaithersburg, 2023. DOI: https://doi.org/10.6028/NIST.SP.800-82r3.
 
 NELSON, Alexander; REKHI, Sanjay; SOUPPAYA, Murugiah; SCARFONE, Karen. **Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile**. NIST SP 800-61 Rev. 3. Gaithersburg, 2025. DOI: https://doi.org/10.6028/NIST.SP.800-61r3.
+
+
+## Nota de autoria da consolidação
+
+A versão final deste relatório, o modelo normalizado de orçamento e a análise com leituras sintéticas foram consolidados individualmente por **Enio** para concluir a entrega documental. A linha do tempo e os papéis de David, Entony e Lucas representam responsabilidades propostas para o exercício; não afirmam que esses integrantes participaram desta simulação de mesa, aprovaram a decisão ou realizaram as análises aqui descritas. Suas contribuições individuais devem ser comprovadas separadamente caso venham a ocorrer.
