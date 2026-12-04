@@ -1,86 +1,88 @@
-# Playbook Operacional de Resposta a Incidentes FDIA (Versão Preliminar)
+# Playbook Operacional de Resposta a Incidentes FDIA — Versão Final do Exercício Acadêmico
 
-**Responsáveis pelo documento:** Lucas Gabriel da Silva Souza (2024015209) e Entony Richard da Silva Santos (2024002087)  
-**Coordenação do registro de crise:** Enio Eduardo Leão da Silva Junior (2024002837)  
-**Data da revisão:** 04/12/2026  
-**Fundamentação de referência:** Szczepaniuk (2025); Al Khasabah et al. (2025); NIST SP 800-82 Rev. 3; NIST SP 800-61 Rev. 3
+**Projeto:** PG-FDIA Grid GP  
+**Coordenação do exercício:** Enio Eduardo Leão da Silva Junior (2024002837)  
+**Responsáveis previstos no documento inicial:** Lucas Gabriel da Silva Souza (2024015209) e Entony Richard da Silva Santos (2024002087)  
+**Revisão documental:** 04/12/2026  
+**Referências complementares:** NIST SP 800-82 Rev. 3 (2023); NIST SP 800-61 Rev. 3 (2025)
 
-## 1. Fluxo de Resposta e Contenção em 4 Fases
+> Este playbook é um procedimento acadêmico para estudo de mesa com dados sintéticos. Não autoriza operação, acesso, comando, isolamento, alteração ou teste em qualquer infraestrutura elétrica real.
 
-| Fase | Gatilho / Indicador | Ações Operacionais Propostas | Papel Responsável | SLA Máximo (meta simulada) |
-| :--- | :--- | :--- | :--- | :---: |
-| **1. Triagem e Detecção** | Divergência entre estimação de estado e carga histórica; falha de autenticação/HMAC | Sinalizar alerta no EMS e avaliar, conforme protocolo autorizado, a suspensão de comandos automáticos de redespacho (AGC) | Operador de Sala de Controle (EMS) | 5 min |
-| **2. Contenção** | Confirmação de telemetria anômala em RTU/PMU | Isolar logicamente o canal suspeito mediante autorização operacional, utilizar medições redundantes verificadas e restringir escrita remota | Engenheiro de Segurança OT / SCADA | 15 min |
-| **3. Erradicação** | Origem comprometida identificada (enlace, credencial ou firmware) | Revogar ou rotacionar credenciais afetadas conforme procedimento, providenciar failover seguro e validar integridade de firmware | Equipe de Resposta a Incidentes (CSIRT) | 60 min |
-| **4. Recuperação e Lições** | Canal validado e medições consistentes | Reintegrar gradualmente ativos após validação técnica, atualizar riscos e elaborar relatório pós-incidente | Gestor de Operação e Riscos | 24 horas |
+## 1. Objetivo
 
-## 2. Critérios de Segurança e Escalonamento
+Padronizar reconhecimento, triagem, escalonamento, comunicação, registro e encerramento de uma ocorrência suspeita de FDIA, distinguindo anomalia de ataque confirmado e mantendo rastreabilidade das decisões.
 
-As ações são **propostas para estudo acadêmico**; em uma rede elétrica real, suspensão de AGC, isolamento de SCADA, rotação de chaves e retorno de RTUs exigem aprovação dos operadores responsáveis e procedimentos formais de segurança operacional. Não executar automaticamente mudanças que possam comprometer estabilidade, disponibilidade ou segurança física.
+## 2. Fluxo de resposta em quatro fases
 
-Os SLAs são **metas de exercício**, não valores medidos ou estabelecidos pelos artigos. Devem ser revisados após simulações e aprovação da equipe.
+| Fase | Gatilho/indicador | Procedimento simulado | Papel operacional | Meta de exercício |
+|---|---|---|---|---:|
+| **1. Triagem e detecção** | Divergência entre medição e fontes de referência; falha de integridade/autenticação; resíduo anômalo | Registrar alerta, horário, ativo, fonte e turno; classificar como anomalia em análise; conferir qualidade e contexto dos dados | Operador do exercício / Enio como coordenador | 5 min |
+| **2. Contenção** | Anomalia corroborada por fontes independentes ou suspeita consistente | No cenário de mesa, marcar o dado suspeito como não confiável para a análise, comparar fonte alternativa e simular a escalada para o responsável; nenhuma ação em ativo real | Enio, com parecer técnico de Entony | 15 min |
+| **3. Investigação e erradicação** | Hipótese de causa sustentada por evidências adicionais | Comparar hipótese de FDIA com falha de sensor, comunicação, sincronismo, manutenção ou erro de processamento; registrar evidências e recomendar correção para o plano hipotético | Entony — análise técnica | 60 min |
+| **4. Recuperação e lições** | Dados de referência consistentes e decisão documentada | No exercício, marcar a condição como resolvida apenas quando critérios de consistência forem atendidos; atualizar riscos, decisões, playbook e relatório pós-exercício | Enio e David, com contribuições previstas de Entony e Lucas | 24 h |
 
-## 3. Evidências e Próximos Passos
+Os tempos são **metas didáticas**, não SLAs medidos ou prescritos pelo NIST ou pelos artigos acadêmicos.
 
-- Registrar horário do alerta, medidas observadas, decisões autorizadas e responsáveis.
-- Preservar logs e trilha de auditoria do incidente.
-- Validar a versão preliminar com os responsáveis antes do fechamento da EAP 3.3.
+## 3. Regras de classificação
 
-## 4. Procedimento específico — Missão 4 (alerta simulado na Barra 9)
+- **Alerta:** sinal automático ou relato que merece análise.
+- **Anomalia em análise:** divergência ainda sem causa confirmada.
+- **Suspeita de FDIA:** mais de um indicador independente sugere manipulação intencional, ainda sujeita a investigação.
+- **FDIA confirmada (no exercício):** somente quando as evidências sintéticas e as regras definidas pelo exercício sustentarem essa conclusão.
+- **Falso positivo/causa alternativa:** falha de sensor, comunicação, sincronismo, configuração, manutenção ou dado de referência inadequado.
 
-### 4.1 Escopo da simulação
+Um único alerta, isoladamente, não comprova ação maliciosa.
 
-O exercício considera orçamento de proteção reduzido em 30% e um alerta de inconsistência em medidor da área priorizada. Para o cenário didático, a equipe considera a **Barra 9** como ponto afetado. A existência do alerta **não confirma FDIA**. As atividades abaixo serão executadas somente sobre dados sintéticos, planilhas e modelo acadêmico isolado, sem conexão com equipamentos, SCADA ou rede elétrica real.
+## 4. Protocolo da Missão 4 — Barra 9 (cenário simulado)
 
-### 4.2 Fluxo padronizado do alerta
+### 4.1 Premissa
 
-| Etapa | Ação no exercício | Responsável primário | Registro obrigatório |
-|---|---|---|---|
-| **1. Receber e registrar** | Anotar ID do alerta, horário simulado, medidor/Barra 9, valor observado, fonte e turno que recebeu | Operador simulado; coordenação de Enio | Registro cronológico do evento |
-| **2. Classificar inicialmente** | Marcar como **anomalia em análise**, não como FDIA confirmada; definir severidade preliminar e abrir o registro do incidente | Enio — coordenação | Estado inicial e justificativa |
-| **3. Fazer verificação cruzada** | Comparar a medição com fontes independentes/sintéticas, estimativa de estado, histórico e sequência temporal; verificar também hipótese de erro de sensor, comunicação, sincronismo ou manutenção | Entony — análise técnica | Tabela de evidências e hipóteses |
-| **4. Recomendar contenção** | No cenário de mesa, simular restrição do uso do dado suspeito para decisões dependentes, usando apenas valores alternativos previamente validados; não executar comandos reais nem alterar ativos | Enio, com parecer de Entony | Alternativa escolhida e autorização simulada |
-| **5. Escalonar e comunicar** | Encaminhar a ocorrência ao responsável de segurança/OT e ao gestor do exercício; informar status conhecido, incertezas, impacto e próxima atualização | Lucas — procedimento e comunicação, com Enio como aprovador | Mensagem, destinatários e horário |
-| **6. Recuperar e encerrar** | No exercício, reintegrar o dado apenas após critérios simulados de consistência e revisão; documentar causa provável, lacunas e ações futuras | Entony e Enio | Relatório pós-exercício e atualização de riscos |
+A equipe escolheu a Barra 9 do modelo IEEE 14-Bus como alvo didático porque o enunciado descreve medidor importante insuficientemente protegido. A identificação da Barra 9 é uma premissa do grupo, não uma informação do professor. Todos os dados abaixo são sintéticos e servem exclusivamente para ensaiar o procedimento.
 
-### 4.3 Critérios de escalonamento
+### 4.2 Sequência padronizada
 
-O alerta permanece como **suspeita** enquanto não houver evidência corroborada. Para avançar a classificação, a equipe deve procurar mais de um indicador independente, por exemplo:
+1. **Receber e registrar:** anotar ID simulado, horário, barra, valor, origem e turno.
+2. **Classificar:** iniciar como anomalia em análise; não declarar FDIA.
+3. **Verificar:** comparar a leitura com fontes independentes sintéticas, histórico e estimativa do modelo; considerar falha de medidor, comunicação, sincronismo ou manutenção.
+4. **Recomendar contenção:** no exercício, marcar o dado como não confiável para decisões analíticas e usar referência validada; registrar autorização simulada.
+5. **Escalonar:** informar coordenação e responsável técnico, compartilhando fatos conhecidos, incertezas e próxima atualização.
+6. **Recuperar e encerrar:** documentar resultado, hipótese mais provável, evidências que faltaram e ação de melhoria.
 
-- divergência persistente entre a medição e fontes de referência independentes;
-- resíduo/anomalia no estimador de estado, interpretado com o contexto do modelo;
-- falha de autenticação ou integridade da mensagem;
-- inconsistência temporal ou alteração não explicada de configuração.
+### 4.3 Papéis na equipe
 
-Uma falha isolada ou um único alerta não basta, por si só, para atribuir a causa a um invasor. Erros de medidor, comunicação, sincronismo e qualidade de dados também devem ser avaliados.
-
-### 4.4 Papéis e responsabilidades na equipe
-
-| Integrante | Papel na Missão 4 | Evidência a registrar |
+| Integrante | Papel planejado | Evidência esperada |
 |---|---|---|
-| **Enio** | Coordenar o exercício, convocar a revisão, registrar a decisão e aprovar a comunicação simulada | Ata/decisão, issue e atualização de planejamento |
-| **David** | Atualizar o registro de riscos, acompanhar impacto de custo/prazo e evidências | Registro de riscos e histórico da issue |
-| **Entony** | Revisar pontuação/priorização, analisar a consistência simulada e propor controles | Matriz IEEE 14-Bus e tabela de evidências |
-| **Lucas** | Revisar o procedimento de resposta, escalonamento e passagem de informação | Esta seção do playbook e comentário/PR de contribuição; atribuição formal no GitHub fica pendente enquanto persistir o erro de convite |
+| **Enio** | Coordenar o exercício, registrar decisões e aprovar comunicação | Issue #6, ata/registro e planejamento |
+| **David** | Atualizar riscos, impactos, custo, prazo e evidências | Registro de riscos e issue #4/#6 |
+| **Entony** | Revisar a matriz, o modelo e a análise técnica do alerta | Matriz IEEE 14-Bus e comentário/revisão |
+| **Lucas** | Revisar o procedimento de resposta, escalonamento e passagem de informação | Revisão/PR/comentário; atribuição formal no GitHub pendente pelo convite |
 
-### 4.5 Comunicação simulada inicial
+A indicação de papel na matriz não substitui evidência de contribuição individual efetivamente registrada.
 
-> **Assunto: Alerta de inconsistência em medidor crítico — em análise**
->
-> Foi registrado um alerta simulado de inconsistência associado ao medidor da Barra 9 no exercício PG-FDIA Grid. A ocorrência está em triagem e ainda não há confirmação de ataque FDIA. A equipe está comparando os dados com fontes independentes e verificando hipóteses técnicas alternativas. Até a próxima atualização, as decisões do exercício considerarão apenas dados de referência validados. Uma nova comunicação será emitida após a análise técnica.
+## 5. Comunicação inicial
 
-### 4.6 Resultado esperado e critério de aceite
+**Assunto: Alerta simulado de inconsistência em medidor crítico — ocorrência em análise**
 
-- O evento é classificado sem antecipar a causa.
-- O responsável pela triagem, análise, decisão e comunicação está identificado.
-- As alternativas e a justificativa ficam registradas.
-- O impacto da redução orçamentária aparece na matriz e no planejamento.
-- O procedimento produz trilha de auditoria com horário, evidências e decisão.
-- A simulação não envolve qualquer ação em sistemas elétricos reais.
+Foi registrado um alerta simulado de inconsistência associado ao medidor da Barra 9 no exercício PG-FDIA Grid. A ocorrência está em triagem e, neste momento, não há confirmação de ataque FDIA. A equipe está comparando os dados com fontes independentes e verificando hipóteses técnicas alternativas, incluindo falha de medição, comunicação e sincronismo. O plano de proteção também está sendo reavaliado em razão da redução simulada de 30% do orçamento. Uma nova atualização será emitida após a revisão técnica do cenário.
 
-## 5. Referências complementares
+## 6. Checklist de registro do incidente
 
-- NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY (NIST). **Guide to Operational Technology (OT) Security**. NIST SP 800-82 Rev. 3. Gaithersburg, 2023. Disponível em: https://doi.org/10.6028/NIST.SP.800-82r3.
-- NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY (NIST). **Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile**. NIST SP 800-61 Rev. 3. Gaithersburg, 2025. Disponível em: https://doi.org/10.6028/NIST.SP.800-61r3.
+- [ ] ID do alerta e horário do exercício.
+- [ ] Barra/medidor e fonte da leitura.
+- [ ] Nome/papel de quem recebeu e de quem classificou.
+- [ ] Evidências sintéticas e fontes comparadas.
+- [ ] Hipóteses alternativas avaliadas.
+- [ ] Decisão de contenção simulada e justificativa.
+- [ ] Destinatários, mensagem e horário do escalonamento.
+- [ ] Resultado, limitações e lições aprendidas.
+- [ ] Atualização da matriz de riscos e da matriz de priorização.
 
-As publicações do NIST apoiam o planejamento de resposta, análise, contenção, recuperação, comunicação e gestão de riscos em OT. Sua aplicação no presente trabalho é adaptada ao exercício acadêmico, não constituindo procedimento autorizado para operação real.
+## 7. Segurança e limites do exercício
+
+A simulação deve ocorrer apenas com dados sintéticos, tabelas e modelo acadêmico sem conexão com infraestrutura real. Não executar comandos de controle, varreduras, alterações de configuração, desconexões, rotação de credenciais ou testes em RTU, PMU, medidor, SCADA ou EMS real. Em ambiente operacional, qualquer ação exige autoridade, análise de segurança e procedimento formal do operador responsável.
+
+## 8. Referências complementares
+
+NATIONAL INSTITUTE OF STANDARDS AND TECHNOLOGY. **Guide to Operational Technology (OT) Security**. NIST SP 800-82 Rev. 3. Gaithersburg, 2023. DOI: https://doi.org/10.6028/NIST.SP.800-82r3.
+
+NELSON, Alexander; REKHI, Sanjay; SOUPPAYA, Murugiah; SCARFONE, Karen. **Incident Response Recommendations and Considerations for Cybersecurity Risk Management: A CSF 2.0 Community Profile**. NIST SP 800-61 Rev. 3. Gaithersburg, 2025. DOI: https://doi.org/10.6028/NIST.SP.800-61r3.
