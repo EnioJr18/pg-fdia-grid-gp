@@ -1,37 +1,29 @@
-# Matriz de Rastreabilidade
+# Matriz de Rastreabilidade — PG-FDIA Grid GP
 
-Use esta matriz para relacionar requisito/critério, atividade, responsável, evidência e entrega. As datas de 13/11, 20/11 e 27/11 eram marcos originais; as atividades novas de Missão 4 receberam replanejamento interno após o enunciado publicado em 03/12/2026.
+As datas de 13/11, 20/11 e 27/11/2026 são os marcos originais. A Missão 4 foi divulgada em 03/12 e consolidada documentalmente em 04/12/2026. Status abaixo reflete os artefatos disponíveis e não presume aceite do professor ou participação individual sem evidência.
 
-| ID | Requisito / Critério | Issue / Atividade | Responsável | Evidência | Status em 04/12/2026 | Data / referência |
-|---|---|---|---|---|---|---|
-| RT-01 | Artigo 1 — FDIA | Issue #1 | David | Issue e comentários | Concluído (issue fechada) | 13/11/2026 |
-| RT-02 | Artigo 2 — Gestão | Issue #2 | Lucas (planejado; assignee anterior a corrigir) | Issue e comentários; atribuição formal pendente | Documento/registro a conferir | 20/11/2026 |
-| RT-03 | Artigo 3 — Arquitetura | Issue #3 | Entony | Issue e comentários | Concluído (issue fechada) | 27/11/2026 |
-| RT-04 | Registro e acompanhamento de riscos | Issue #4 | David | Registro de riscos e issue | Entrega inicial concluída; atualização M4 incorporada | Entrega inicial 03/12; revisão 04/12 |
-| RT-05 | Evidência de decisões | Issue #5 | Enio; Lucas consultado/planejado | Auditoria e decisões, comentários e decisão M4 | Em revisão | 27/11/2026; revisão 04/12 |
-| RT-06 | Crise / Missão 4 — PG-FDIA Grid | Issue #6 | Enio (A), David (riscos), Entony (técnico), Lucas (procedimento planejado) | Relatório Missão 4, issue e atualização de riscos | Em andamento | Enunciado 03/12; meta interna 08/12 |
-| RT-07 | EAP 3.1 — Ameaças FDIA e controles por camada | Issue #7 | David | Controles por camada, issue e histórico de revisão | Issue fechada; autoria/revisão individual deve permanecer rastreável | 20/11/2026 |
-| RT-08 | EAP 3.2 — Matriz de Priorização IEEE 14-Bus | Issue #8 | Entony | Matriz IEEE 14-Bus, issue | Em revisão; adendo da Missão 4 | 20/11/2026; revisão 04/12 |
-| RT-09 | EAP 3.3 — Playbook de resposta FDIA | Issue #9 | Enio (issue); Lucas e Entony (documento) | Playbook FDIA, issue e comentários | Em andamento / revisão M4 | 25/11/2026; revisão 04/12 |
-| RT-10 | Reavaliação de orçamento e prioridade de medidores | Issue #6 / tarefa vinculada | Entony + Enio | Seção 4 da matriz e relatório M4 | Em andamento | Meta interna 05/12 |
-| RT-11 | Procedimento padronizado de resposta ao alerta simulado | Issue #6 / tarefa vinculada | Lucas (planejado) + Enio | Seção 4 do playbook e relatório M4 | Em andamento; contribuição de Lucas pendente | Meta interna 07/12 |
+| ID | Requisito / Critério | Issue / Atividade | Responsável previsto | Evidência versionada | Estado documental em 04/12/2026 |
+|---|---|---|---|---|---|
+| RT-01 | Artigo 1 — FDIA | #1 | David | [Síntese crítica 07](./07-artigo-1-fdia.md), issue #1 | Síntese criada; issue fechada; revisar autoria/aceite |
+| RT-02 | Artigo 2 — Gestão | #2 | Lucas (planejado; assignee formal pendente) | [Síntese crítica 08](./08-artigo-2-gestao.md), issue #2 | Síntese criada; issue fechada; convite de Lucas com erro |
+| RT-03 | Artigo 3 — Arquitetura | #3 | Entony | [Síntese crítica 09](./09-artigo-3-arquitetura.md), issue #3 | Síntese criada; issue fechada; revisar aceite |
+| RT-04 | Controles FDIA por camada / A3 | #7 | David originalmente; Enio consolidou a versão final | [Controles por camada](./01-controles-por-camada.md) | Documento criado e corrigido; revisão individual de David ainda não comprovada |
+| RT-05 | Matriz IEEE 14-Bus / A3 | #8 | Entony originalmente; Enio consolidou a versão final | [Matriz de priorização](./02-matriz-priorizacao-ieee14.md) | Documento atualizado com M4 e custo normalizado hipotético; requer validação técnica |
+| RT-06 | Playbook de resposta / A3 | #9 | Lucas e Entony previstos; Enio coordenou | [Playbook](./03-playbook-resposta-fdia.md) | Documento atualizado com procedimento e comunicação M4 |
+| RT-07 | Riscos e acompanhamento / A5 | #4 | David | [Riscos R1–R7](./05-registro-acompanhamento-riscos.md) | Entrega inicial atribuída a David conforme informação da equipe; issue #4 fechada; atualização M4 incorporada |
+| RT-08 | Decisões técnicas/gestão / A6 | #5 | Enio; Lucas consultado | [Auditoria e decisões D1–D4](./04-auditoria-riscos-decisoes-20-11.md) | Documento consolidado; issue #5 |
+| RT-09 | Missão 4 — impacto, alternativas e decisão | #6 | Enio; David e Entony em papéis previstos; Lucas no playbook | [Relatório da Missão 4](./06-missao-4-crise-inesperada.md) | Cenário, quatro alternativas, decisão, orçamento normalizado e mesa sintética documentados |
+| RT-10 | Gestão de responsabilidade | RACI | Todos conforme papéis | [RACI](./RACI.md) | Matriz atualizada, com ressalva de acesso/atribuição de Lucas |
+| RT-11 | TAP e escopo | TAP | Enio consolidou | [TAP](./TAP.md) | Objetivo, escopo, fora de escopo, entregáveis e critérios de sucesso atualizados |
 
-## Labels previstas
+## Referências bibliográficas
+- [Artigo 1 — Liang et al. (2017)](./07-artigo-1-fdia.md)
+- [Artigo 2 — Al Khasabah et al. (2025)](./08-artigo-2-gestao.md)
+- [Artigo 3 — Szczepaniuk e Szczepaniuk (2025)](./09-artigo-3-arquitetura.md)
 
-- artigo-1-fdia
-- artigo-2-gestao
-- artigo-3-arquitetura
-- risco
-- decisao
-- crise-missao-4
-
-## Atualização
-
-Ao concluir ou revisar uma atividade, atualize a linha correspondente com:
-1. número/link da issue;
-2. responsável efetivo e contribuições planejadas separadas;
-3. PR, commit ou comentário usado como evidência;
-4. status real;
-5. data efetiva da entrega.
-
-Não tratar meta interna como prazo formal do professor. A atribuição formal de Lucas continua pendente enquanto o erro de convite não for resolvido.
+## Critérios de evidência
+1. Vincular issue, responsável e artefato.
+2. Registrar commits, PRs, revisões ou comentários reais como evidência individual.
+3. Separar responsabilidade planejada de execução efetivamente comprovada.
+4. Registrar data efetiva e estado de aceite.
+5. Não confundir publicação de um documento com validação técnica ou aprovação do professor.
