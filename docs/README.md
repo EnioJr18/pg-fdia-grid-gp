@@ -4,8 +4,9 @@ Esta pasta reúne os artefatos acadêmicos, técnicos e de gestão do PG-FDIA Gr
 
 ## Gestão e planejamento
 - [TAP.md](./TAP.md) — Termo de Abertura do Projeto.
-- [RACI.md](./RACI.md) — papéis e responsabilidades.
+- [RACI.md](./RACI.md) — papéis planejados e distinção entre contribuição comprovada e planejada.
 - [Matriz-de-Rastreabilidade.md](./Matriz-de-Rastreabilidade.md) — critérios, issues e evidências.
+- [10-status-final-entrega.md](./10-status-final-entrega.md) — pacote de submissão, estado das issues e limitações.
 - [04-auditoria-riscos-decisoes-20-11.md](./04-auditoria-riscos-decisoes-20-11.md) — decisões D1–D4 e revisão do ciclo.
 - [05-registro-acompanhamento-riscos.md](./05-registro-acompanhamento-riscos.md) — riscos R1–R7.
 
@@ -20,13 +21,13 @@ Esta pasta reúne os artefatos acadêmicos, técnicos e de gestão do PG-FDIA Gr
 - [03-playbook-resposta-fdia.md](./03-playbook-resposta-fdia.md) — procedimento, escalonamento e comunicação de incidentes simulados.
 - [06-missao-4-crise-inesperada.md](./06-missao-4-crise-inesperada.md) — Missão 4 completa: impacto, alternativas, decisão, exercício de mesa e planejamento.
 
-## Marcos originais
-| Marco | Data |
+## Marcos
+| Marco original | Data |
 |---|---|
 | Marco 1 | 13/11/2026 |
 | Marco 2 | 20/11/2026 |
 | Marco 3 | 27/11/2026 |
 
-Os marcos originais já passaram. A data da Missão 4 (03/12/2026) e a consolidação documental (04/12/2026) estão registradas nos arquivos correspondentes. Metas internas de organização não substituem prazo oficial do professor.
+As datas originais já passaram. A Missão 4 foi divulgada em 03/12/2026 e consolidada documentalmente em 04/12/2026. Metas internas de organização não substituem prazo oficial do professor.
 
-Todos os cenários e leituras de Missão 4 são sintéticos. Não executar testes ou intervenções em infraestrutura elétrica real.
+Todos os cenários e leituras da Missão 4 são sintéticos. Não executar testes ou intervenções em infraestrutura elétrica real.
